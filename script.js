@@ -1,4 +1,4 @@
-const ADMIN_PASSWORD = "MollyMichael1";
+const ADMIN_PASSWORD = "MoonlightAdmin1";
 const CHECKOUT_ENDPOINT = "/api/create-checkout";
 const CHECKOUT_PROCESSOR_CONNECTED = false;
 
